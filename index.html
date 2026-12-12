@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="しくみのアトリエのWebアプリケーション開発ポートフォリオ。業務向けWebアプリと店舗サイトの4作品を紹介します。">
+  <title>しくみのアトリエ | Web Application Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://shikumi-atelier.github.io/">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">WEB APPLICATION DEVELOPER / PORTFOLIO</p>
+      <p class="identity">しくみのアトリエ</p>
+      <h1>Webアプリケーション<br>開発ポートフォリオ</h1>
+      <p class="lead">Pythonを中心に、業務向けWebアプリや小規模なWebサイトを設計・実装しています。入力、処理、保存、出力、テストまで、業務の流れを一通り動く形にすることを重視しています。</p>
+      <p class="concept">業務の流れを、使える形にする。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#works">代表作品を見る</a>
+        <a class="button secondary" href="#profile">経験・スキル</a>
+      </div>
+      <p class="notice">掲載データはすべて架空です。Sales / Salon / Quote の公開サンプルはログイン不要で閲覧できます。入力・保存などの操作用デモは認証付きです。</p>
+    </header>
+
+    <section class="overview" aria-labelledby="overview-title">
+      <div>
+        <p class="section-label">WHAT I BUILD</p>
+        <h2 id="overview-title">見た目だけでなく、業務の前後まで。</h2>
+      </div>
+      <p>画面だけでなく、入力検証、データ保存、競合防止、帳票出力、テスト、公開時のデータ取扱いまで含めて実装します。代表4作品では、集計・予約・帳票・店舗UIという異なるテーマを扱っています。</p>
+    </section>
+
+    <section id="works" class="section-block" aria-labelledby="works-title">
+      <div class="section-heading">
+        <p class="section-label">FEATURED PROJECTS</p>
+        <h2 id="works-title">代表4作品</h2>
+        <p>「何を作ったか」だけでなく、「どんな課題をどう解いたか」が分かるようにまとめています。</p>
+      </div>
+
+      <div class="works">
+        <article class="card featured">
+          <div class="card-top"><span class="index">01</span><span class="tag">DATA / AUTOMATION</span></div>
+          <h3>Sales Dashboard</h3>
+          <p>複数店舗の売上CSV / Excelを読み込み、検証・集計・前月比較・KPI表示・再出力まで自動化する業務ダッシュボード。</p>
+          <dl class="case-mini">
+            <div><dt>Problem</dt><dd>月次集計の転記・計算・確認作業を減らす。</dd></div>
+            <div><dt>Decision</dt><dd>入力検証から再出力までを一つのフローに統合。</dd></div>
+            <div><dt>Verification</dt><dd>55テストでCSV/XLSX・異常入力・KPI・出力を確認。</dd></div>
+          </dl>
+          <div class="meta"><span>Python</span><span>openpyxl</span><span>HTTP</span></div>
+          <div class="card-actions">
+            <a class="button primary" href="https://sales-dashboard-demo-6ald.onrender.com/dashboard-demo" target="_blank" rel="noopener">公開サンプル</a>
+            <a class="text-link" href="#case-sales">Case Study ↓</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="index">02</span><span class="tag">CRUD / OPERATIONS</span></div>
+          <h3>Salon Flow</h3>
+          <p>小規模サロンの予約受付を想定した予約・顧客管理デモ。登録、検索、編集、来店状態の更新、顧客履歴まで扱います。</p>
+          <dl class="case-mini">
+            <div><dt>Problem</dt><dd>予約・来店状況・顧客履歴を一画面で追えるようにする。</dd></div>
+            <div><dt>Decision</dt><dd>SQLiteの書き込み時に重複確認も行い、二重予約を防止。</dd></div>
+            <div><dt>Verification</dt><dd>10テストでCRUD・競合・履歴・公開デモ動作を確認。</dd></div>
+          </dl>
+          <div class="meta"><span>Python</span><span>SQLite</span><span>HTML/CSS</span></div>
+          <div class="card-actions">
+            <a class="button primary" href="https://salon-flow-demo.onrender.com/preview" target="_blank" rel="noopener">公開サンプル</a>
+            <a class="text-link" href="#case-salon">Case Study ↓</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="index">03</span><span class="tag">DOCUMENT / WORKFLOW</span></div>
+          <h3>Quote Desk</h3>
+          <p>見積作成から請求書への引き継ぎ、日本語PDF出力までを一つの流れにした帳票業務ツール。</p>
+          <dl class="case-mini">
+            <div><dt>Problem</dt><dd>見積から請求への転記と金額計算ミスを減らす。</dd></div>
+            <div><dt>Decision</dt><dd>Decimalで計算し、見積と請求を独立データとして保持。</dd></div>
+            <div><dt>Verification</dt><dd>17テストで境界値・日付・PDF・HTTP入力を確認。</dd></div>
+          </dl>
+          <div class="meta"><span>Python</span><span>SQLite</span><span>ReportLab</span></div>
+          <div class="card-actions">
+            <a class="button primary" href="https://quote-desk-demo.onrender.com/preview" target="_blank" rel="noopener">公開サンプル</a>
+            <a class="text-link" href="#case-quote">Case Study ↓</a>
+          </div>
+        </article>
+
+        <article class="card visual">
+          <div class="card-top"><span class="index">04</span><span class="tag">STATIC / UI</span></div>
+          <h3>喫茶 凪</h3>
+          <p>福岡の架空喫茶店を題材にした静的サイト。情報設計、余白、タイポグラフィ、レスポンシブ表現を重視しました。</p>
+          <dl class="case-mini">
+            <div><dt>Problem</dt><dd>店舗の雰囲気と必要情報を、迷わず読める一枚にまとめる。</dd></div>
+            <div><dt>Decision</dt><dd>写真素材に依存せず、CSSと文字組みで世界観を構成。</dd></div>
+            <div><dt>Verification</dt><dd>PC / iPhone幅でレイアウトと見出し折返しを確認。</dd></div>
+          </dl>
+          <div class="meta"><span>HTML</span><span>CSS</span><span>Cloudflare Pages</span></div>
+          <div class="card-actions">
+            <a class="button primary" href="https://kissaten-nagi.pages.dev/" target="_blank" rel="noopener">Live Demo</a>
+            <a class="text-link" href="#case-nagi">Case Study ↓</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-studies section-block" aria-labelledby="case-title">
+      <div class="section-heading">
+        <p class="section-label">CASE STUDIES</p>
+        <h2 id="case-title">設計判断と検証</h2>
+        <p>代表作品について、機能一覧より一段深い「課題・判断・検証」を抜き出しています。</p>
+      </div>
+
+      <article id="case-sales" class="case-study">
+        <div class="case-number">01</div>
+        <div class="case-copy">
+          <p class="tag">SALES DASHBOARD</p>
+          <h3>手集計の流れを、そのまま自動化の単位にした。</h3>
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>店舗ごとの売上ファイルを開き、日付・金額を確認し、転記・集計・前月比較・報告ファイル作成まで行う作業を想定。</p></div>
+            <div><h4>Decision</h4><p>CSV / XLSXの読み込み、入力検証、月別・店舗別集計、KPI、CSV / Excel再出力を一つのWebフローに統合。アップロードデータは永続保存しない設計にした。</p></div>
+            <div><h4>Verification</h4><p>返品などの負数、異常行、CSV/XLSX、KPI、HTML escaping、出力まで55テスト。公開デモでも認証・Health・CSV取得を実アクセスで確認。</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-salon" class="case-study">
+        <div class="case-number">02</div>
+        <div class="case-copy">
+          <p class="tag">SALON FLOW</p>
+          <h3>CRUDだけでなく、予約業務の「競合」を扱う。</h3>
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>予約一覧だけではなく、登録・変更・来店状態・顧客履歴を一つの小さな業務システムとして扱う必要がある。</p></div>
+            <div><h4>Decision</h4><p>予約登録時の重複確認と書き込みを同じSQLiteトランザクション内で扱い、同一日時の二重予約を防止。電話番号を軸に顧客履歴を参照できるようにした。</p></div>
+            <div><h4>Verification</h4><p>CRUD、競合防止、履歴、入力検証を10テスト。公開版は一時SQLiteを使い、再起動後に訪問者入力が消えることも実地確認。</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-quote" class="case-study">
+        <div class="case-number">03</div>
+        <div class="case-copy">
+          <p class="tag">QUOTE DESK</p>
+          <h3>帳票作成を「計算・状態遷移・PDF」の問題として分けた。</h3>
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>見積から請求への転記、数量・単価・税率の計算、日本語帳票の出力を手作業で行うとミスが起きやすい。</p></div>
+            <div><h4>Decision</h4><p>金額計算にはDecimalを使用。見積から請求へ変換しても元見積は残し、請求書を独立データとして生成。PDFはReportLabで直接生成する。</p></div>
+            <div><h4>Verification</h4><p>数値上限、指数表記、日付前後関係、長文PDF、不正HTTPフォーム、容量超過を含む17テストとPDF表示確認を実施。</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article id="case-nagi" class="case-study">
+        <div class="case-number">04</div>
+        <div class="case-copy">
+          <p class="tag">喫茶 凪</p>
+          <h3>機能ではなく、情報の順序と空気感を設計した。</h3>
+          <div class="case-grid">
+            <div><h4>Problem</h4><p>店舗サイトでは、雰囲気を出しながら営業時間・メニュー・アクセスなど必要情報を見つけやすくする必要がある。</p></div>
+            <div><h4>Decision</h4><p>写真素材に頼らず、余白、文字サイズ、背景、区切りを使って静かな喫茶店のトーンを表現。モバイルでは見出しの折返しも個別調整した。</p></div>
+            <div><h4>Verification</h4><p>PC・iPhone幅での表示確認とHero見出しの折返し修正を実施。Vercel Previewで検証後、Cloudflare Pagesで一般公開した。</p></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="process section-block" aria-labelledby="process-title">
+      <p class="section-label">APPROACH</p>
+      <h2 id="process-title">共通して意識したこと</h2>
+      <div class="process-grid">
+        <div><strong>01</strong><h3>業務を分解する</h3><p>誰が何を入力し、何を判断し、最後に何を得たいかを整理してから実装します。</p></div>
+        <div><strong>02</strong><h3>壊れ方を考える</h3><p>入力異常、重複、サイズ上限、日付・数値の境界などをテストに落とします。</p></div>
+        <div><strong>03</strong><h3>公開時を分ける</h3><p>ローカル機能と公開デモの扱いを分け、公開側では不要な永続化や機密入力を避けます。</p></div>
+      </div>
+    </section>
+
+    <section id="profile" class="profile section-block" aria-labelledby="profile-title">
+      <div class="section-heading">
+        <p class="section-label">PROFILE</p>
+        <h2 id="profile-title">Experience / Skills</h2>
+      </div>
+      <div class="profile-grid">
+        <article>
+          <h3>Experience</h3>
+          <p>Web・業務システム開発に加え、要件整理や顧客対応を含む業務経験があります。画面単体ではなく、実際の作業手順や運用を意識して機能を分解することを得意としています。</p>
+          <ul>
+            <li>業務システム / Webアプリ開発</li>
+            <li>要件整理・仕様確認</li>
+            <li>顧客対応・問い合わせ業務</li>
+            <li>個人開発での設計・実装・テスト・公開</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Skills</h3>
+          <div class="skill-groups">
+            <div><strong>Backend / Data</strong><p>Python, SQLite, CSV / XLSX, PDF</p></div>
+            <div><strong>Frontend</strong><p>TypeScript, React, Next.js, HTML, CSS</p></div>
+            <div><strong>Development</strong><p>Git / GitHub, Docker, Vercel, Render, automated testing</p></div>
+            <div><strong>Focus</strong><p>業務フロー、入力検証、データ境界、テスト、安全なデモ公開</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="access" aria-labelledby="access-title">
+      <div>
+        <p class="section-label">DEMO ACCESS</p>
+        <h2 id="access-title">公開デモについて</h2>
+      </div>
+      <div>
+        <p>Sales Dashboard / Salon Flow / Quote Desk は、架空の固定データを用いた公開サンプルを提供しています。入力・保存などの操作用デモはBasic認証で保護し、認証情報は個別に案内します。</p>
+        <p class="small">Salon Flow / Quote Desk の公開デモは一時SQLiteを利用し、サービス再起動時に初期状態へ戻ります。実在する個人情報・取引情報は入力しないでください。</p>
+      </div>
+    </section>
+
+    <section class="contact section-block" aria-labelledby="contact-title">
+      <p class="section-label">CONTACT</p>
+      <h2 id="contact-title">このポートフォリオについて</h2>
+      <p>ソースコードは現在Private repositoryで管理しています。技術的な詳細やコード確認が必要な場合は、応募・面談時に案内します。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/shikumi-atelier" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="button secondary" href="#works">作品へ戻る</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>しくみのアトリエ / Portfolio / 2026</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

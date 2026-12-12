@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shikumi-atelier.github.io/sitemap.xml
